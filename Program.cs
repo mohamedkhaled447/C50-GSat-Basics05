@@ -71,6 +71,20 @@
 
 
 
+            #region Question 9
+            // Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to attempt the conversion. Print "Unknown genre" if it fails.
+            string genreText = "Mystery";
+            if (Enum.TryParse(genreText, out Genre tryParsedGenre))
+            {
+                Console.WriteLine(tryParsedGenre);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
+            #endregion
+
+
 
 
 
