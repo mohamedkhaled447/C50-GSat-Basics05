@@ -46,6 +46,13 @@
 
 
 
+            #region Question 6
+            // Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            int genreNumber = 1;
+            Genre genreFromInt = (Genre)genreNumber;
+            Console.WriteLine(genreFromInt);
+            #endregion
+
 
 
 
