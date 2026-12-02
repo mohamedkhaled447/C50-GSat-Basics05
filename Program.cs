@@ -20,6 +20,14 @@
 
 
 
+            #region Question 3
+            // Add a public string Title; field to Book. Set it and print it from Main.
+            Book book3 = new Book();
+            book3.Title = "Clean Code";
+            Console.WriteLine(book3.Title);
+            #endregion
+
+
 
 
 
